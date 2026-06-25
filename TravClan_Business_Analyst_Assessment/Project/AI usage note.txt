@@ -1,0 +1,7 @@
+# AI Usage Note
+
+Generative AI (ChatGPT) was used as a development assistant throughout the mini-project. AI helped with structuring the Open-Meteo API integration, suggesting SQL and Python approaches, explaining window functions, and improving the presentation of business insights.
+
+Several AI-generated suggestions required manual verification and correction before implementation. These included refining the city-to-coordinate mapping, correcting the merge keys between booking and weather datasets, validating date formatting, adjusting weather thresholds used for analysis, debugging SQL queries, and verifying that all outputs matched the assessment requirements.
+
+All API integration, data validation, debugging, analysis, visualizations, business conclusions, and final documentation were reviewed, tested, and finalized by the author.
